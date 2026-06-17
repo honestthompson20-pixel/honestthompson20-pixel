@@ -1,0 +1,247 @@
+ <!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RECALDO DE LUXURY HOTEL | Nyota 5</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37', /* Dhahabu halisi ya kifahari */
+                        darkNavy: '#0B101D', /* Bluu ya usiku iliyokoza zaidi */
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts kwa ajili ya Muonekano wa Kifahari -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="fixed w-full z-50 bg-darkNavy/85 backdrop-blur-md text-white border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex justify-between items-center">
+            <!-- Brand Jipya & Nyota Tano -->
+            <div class="flex flex-col">
+                <a href="#" class="text-xl md:text-2xl font-serif tracking-widest text-gold font-bold">RECALDO</a>
+                <span class="text-xs tracking-[0.25em] text-white/60 uppercase font-light -mt-1">De Luxury Hotel</span>
+                <!-- Nyota 5 Ndogo za Dhahabu -->
+                <div class="flex space-x-1 mt-1 text-[10px] text-gold">⭐⭐⭐⭐⭐</div>
+            </div>
+            
+            <!-- Menu Links -->
+            <div class="hidden lg:flex space-x-8 text-xs uppercase tracking-widest font-medium">
+                <a href="#" class="text-gold transition">Nyumbani</a>
+                <a href="#vyumba" class="hover:text-gold transition">Vyumba & Suits</a>
+                <a href="#huduma" class="hover:text-gold transition">Huduma za Nyota 5</a>
+                <a href="#wasiliana" class="hover:text-gold transition">Wasiliana Nasi</a>
+            </div>
+
+            <!-- CTA Button -->
+            <a href="#book" class="bg-gold text-darkNavy font-semibold px-6 py-3 text-xs uppercase tracking-wider hover:bg-white hover:text-darkNavy transition duration-300 hidden sm:block">
+                Weka Nafasi Sasa
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION (Kifahari Zaidi) -->
+    <section class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: linear-gradient(rgba(11, 16, 29, 0.65), rgba(11, 16, 29, 0.7)), url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1600');">
+        <div class="text-center text-white px-4 max-w-4xl mt-24">
+            <!-- Nyota Tano Kubwa Juu ya Kichwa cha Habari -->
+            <div class="flex justify-center space-x-2 mb-4 text-sm tracking-widest text-gold animate-pulse">
+                ⭐⭐⭐⭐⭐
+            </div>
+            <p class="text-gold uppercase tracking-[0.3em] text-xs mb-3 font-semibold">Uzoefu Uliotukuka • Ustawi • Fahari</p>
+            <h1 class="text-4xl md:text-7xl font-serif font-light tracking-wide leading-tight mb-8">
+                Karibu <span class="italic font-normal text-gold">Recaldo</span>
+            </h1>
+            <p class="text-white/80 text-sm md:text-base tracking-wide max-w-xl mx-auto mb-10 font-light">
+                Sehemu pekee ambapo usanifu wa kisasa wa kimataifa unakutana na ukarimu wa kiwango cha juu cha Nyota Tano.
+            </p>
+            <a href="#vyumba" class="border border-gold text-gold hover:bg-gold hover:text-darkNavy px-8 py-3.5 uppercase text-xs tracking-widest font-medium transition duration-300">
+                Angalia Vyumba Vyetu
+            </a>
+        </div>
+
+        <!-- QUICK BOOKING BAR -->
+        <div id="book" class="absolute bottom-0 w-full max-w-5xl bg-white shadow-2xl p-6 grid grid-cols-2 md:grid-cols-4 gap-4 transform translate-y-1/2 left-1/2 -translate-x-1/2 z-20 border-t-2 border-gold">
+            <div>
+                <label class="block text-xs uppercase text-gray-400 tracking-wider mb-2">Siku ya Kuingia</label>
+                <input type="date" class="w-full bg-gray-50 border border-gray-200 p-2.5 text-sm focus:outline-none focus:border-gold">
+            </div>
+            <div>
+                <label class="block text-xs uppercase text-gray-400 tracking-wider mb-2">Siku ya Kutoka</label>
+                <input type="date" class="w-full bg-gray-50 border border-gray-200 p-2.5 text-sm focus:outline-none focus:border-gold">
+            </div>
+            <div>
+                <label class="block text-xs uppercase text-gray-400 tracking-wider mb-2">Wageni</label>
+                <select class="w-full bg-gray-50 border border-gray-200 p-2.5 text-sm focus:outline-none focus:border-gold">
+                    <option>Mtu 1</option>
+                    <option selected>Watu 2 (Double)</option>
+                    <option>Watu 3+</option>
+                </select>
+            </div>
+            <div class="flex items-end">
+                <button class="w-full bg-darkNavy text-white hover:bg-gold hover:text-darkNavy transition duration-300 font-serif uppercase tracking-widest text-xs py-3.5 font-bold">
+                    Tafuta Chumba
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. WELCOME SECTION WITH REAL LUXURY BACKDROP -->
+    <section class="pt-40 pb-20 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <div class="flex space-x-1 text-xs text-gold mb-2">⭐⭐⭐⭐⭐</div>
+            <h2 class="text-3xl md:text-5xl font-serif mb-6 text-darkNavy leading-tight">Ufahari Uliobuniwa Kwa Ajili Yako</h2>
+            <div class="w-12 h-[2px] bg-gold mb-6"></div>
+            <p class="text-gray-600 leading-relaxed text-sm mb-6">
+                Katika **Recaldo De Luxury Hotel**, tunajivunia kutoa huduma inayozidi matarajio yako. Kila kona ya hoteli yetu imepambwa kwa umaridadi wa hali ya juu ili kuhakikisha utulivu kamili wa akili na mwili wako.
+            </p>
+            <p class="text-gray-500 italic text-sm">
+                "Hapa, wewe si mteja tu, wewe ni mfalme."
+            </p>
+        </div>
+        <div class="h-96 rounded-none overflow-hidden shadow-2xl relative">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=800" alt="Recaldo Luxury Pool" class="w-full h-full object-cover">
+        </div>
+    </section>
+
+    <!-- 4. VYUMBA VYA NYOTA TANO (ROOMS) -->
+    <section id="vyumba" class="py-20 bg-darkNavy text-white px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="flex justify-center space-x-1 text-xs text-gold mb-2">⭐⭐⭐⭐⭐</div>
+                <p class="text-gold uppercase tracking-[0.2em] text-xs mb-2">Malazi ya Kifalme</p>
+                <h2 class="text-3xl md:text-4xl font-serif text-white">Vyumba na Suit za Recaldo</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Room 1 -->
+                <div class="bg-slate-900 border border-white/5 overflow-hidden shadow-xl group">
+                    <div class="overflow-hidden relative h-72">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=600" alt="Recaldo Deluxe" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <!-- BEI IMESHABADILIKA HAPA KUWA TSH -->
+                        <span class="absolute top-4 right-4 bg-gold text-darkNavy text-xs uppercase tracking-widest px-3 py-1 font-bold shadow-md">Tsh 950,000 / Usiku</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-serif text-gold mb-2">Signature King Room</h3>
+                        <p class="text-white/60 text-xs mb-4 leading-relaxed">Muonekano wa panorama ya jiji na bahari, kikiwa na samani za kifahari zilizotengenezwa kwa mikono.</p>
+                        <a href="#" class="text-xs font-semibold tracking-wider uppercase text-white hover:text-gold transition">Gundua Chumba →</a>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="bg-slate-900 border border-white/5 overflow-hidden shadow-xl group">
+                    <div class="overflow-hidden relative h-72">
+                        <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=600" alt="Recaldo Royal Suite" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <!-- BEI IMESHABADILIKA HAPA KUWA TSH -->
+                        <span class="absolute top-4 right-4 bg-gold text-darkNavy text-xs uppercase tracking-widest px-3 py-1 font-bold shadow-md">Tsh 1,600,000 / Usiku</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-serif text-gold mb-2">Recaldo Executive Suite</h3>
+                        <p class="text-white/60 text-xs mb-4 leading-relaxed">Inajumuisha sebule kubwa ya mikutano, huduma ya chakula chumbani saa 24, na bafu la marumaru (marble bathroom).</p>
+                        <a href="#" class="text-xs font-semibold tracking-wider uppercase text-white hover:text-gold transition">Gundua Chumba →</a>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="bg-slate-900 border border-white/5 overflow-hidden shadow-xl group">
+                    <div class="overflow-hidden relative h-72">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=600" alt="Recaldo Penthouse" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <!-- BEI IMESHABADILIKA HAPA KUWA TSH -->
+                        <span class="absolute top-4 right-4 bg-gold text-darkNavy text-xs uppercase tracking-widest px-3 py-1 font-bold shadow-md">Tsh 3,200,000 / Usiku</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-serif text-gold mb-2">Presidential Penthouse</h3>
+                        <p class="text-white/60 text-xs mb-4 leading-relaxed">Ghorofa ya juu kabisa (Rooftop). Ina bwawa la kibinafsi, lifti maalumu, na ulinzi thabiti wa kiwango cha juu.</p>
+                        <a href="#" class="text-xs font-semibold tracking-wider uppercase text-white hover:text-gold transition">Gundua Chumba →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. AMENITIES -->
+    <section id="huduma" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <p class="text-gold uppercase tracking-widest text-xs mb-2">Huduma za Hadhi ya Juu</p>
+            <h2 class="text-3xl font-serif text-darkNavy">Uzoefu wa Nyota 5 Havilishi</h2>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div class="p-8 bg-white border border-gray-100 shadow-lg hover:-translate-y-1 transition duration-300">
+                <div class="text-3xl text-gold mb-4">✨</div>
+                <h3 class="font-serif text-base text-darkNavy mb-2">24/7 Butler Service</h3>
+                <p class="text-gray-500 text-xs">Mhudumu binafsi aliyefundishwa kukuhudumia wakati wowote.</p>
+            </div>
+            <div class="p-8 bg-white border border-gray-100 shadow-lg hover:-translate-y-1 transition duration-300">
+                <div class="text-3xl text-gold mb-4">🍷</div>
+                <h3 class="font-serif text-base text-darkNavy mb-2">Fine Wine Lounge</h3>
+                <p class="text-gray-500 text-xs">Mvinyo wa daraja la kwanza kutoka maeneo maarufu duniani.</p>
+            </div>
+            <div class="p-8 bg-white border border-gray-100 shadow-lg hover:-translate-y-1 transition duration-300">
+                <div class="text-3xl text-gold mb-4">💆‍♂️</div>
+                <h3 class="font-serif text-base text-darkNavy mb-2">Royal Spa</h3>
+                <p class="text-gray-500 text-xs">Tiba za ngozi na masaji za kifalme za kutuliza mwili.</p>
+            </div>
+            <div class="p-8 bg-white border border-gray-100 shadow-lg hover:-translate-y-1 transition duration-300">
+                <div class="text-3xl text-gold mb-4">🛩️</div>
+                <h3 class="font-serif text-base text-darkNavy mb-2">Helipad & VIP Transport</h3>
+                <p class="text-gray-500 text-xs">Uwezo wa kutua kwa helikopta na usafiri wa magari ya Rolls-Royce.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer id="wasiliana" class="bg-darkNavy text-white/70 pt-16 pb-8 border-t border-white/10 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 mb-12">
+            <div>
+                <h3 class="text-xl font-serif text-gold mb-2 tracking-wider">RECALDO</h3>
+                <div class="flex space-x-1 text-[9px] text-gold mb-4">⭐⭐⭐⭐⭐</div>
+                <p class="text-xs leading-relaxed text-white/50">Tunaweka viwango vipya vya anasa na ukarimu duniani kote.</p>
+            </div>
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-widest font-semibold mb-4">Kurasa</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#" class="hover:text-gold transition">Kuhusu Recaldo</a></li>
+                    <li><a href="#" class="hover:text-gold transition">Vyumba Maalum</a></li>
+                    <li><a href="#" class="hover:text-gold transition">Ulinzi & Faragha</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-widest font-semibold mb-4">Wasiliana Nasi</h4>
+                <ul class="space-y-2 text-xs text-white/50">
+                    <li>📍 Masaki Beach, Dar es Salaam, Tanzania</li>
+                    <li>📞 +255 699 264 951</li>
+                    <li>✉️ concierge@recaldohotel.com</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-widest font-semibold mb-4">Mwaliko Maalum</h4>
+                <p class="text-xs mb-4 text-white/50">Jiunge na klabu ya wanachama wa VIP wa Recaldo.</p>
+                <div class="flex">
+                    <input type="email" placeholder="Barua pepe yako" class="bg-white/10 px-4 py-2 text-xs w-full focus:outline-none focus:bg-white/20 text-white placeholder-white/30 rounded-none border border-white/10">
+                    <button class="bg-gold text-darkNavy px-4 font-bold hover:bg-white transition">></button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-white/10 pt-8 text-center text-xs text-white/40">
+            &copy; 2026 RECALDO DE LUXURY HOTEL. Nyota 5 Imethibitishwa. Haki zote zimehifadhiwa.
+        </div>
+    </footer>
+
+</body>
+</html>
